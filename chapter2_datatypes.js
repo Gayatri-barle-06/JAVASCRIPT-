@@ -1,0 +1,161 @@
+//  DATATYPES  there are 8 types of data tyoe in JAVASCRIPT
+//  there are 7 primitive datatype and 1 non primitive that is object datatype 
+
+//  UNDEFINED DATATYPE
+
+let a;             // when we don't assign the value in variable then js gives "undefined"
+console.log(a);
+console.log(typeof a)        //  UNDEFINED 
+
+//there are main 4 cases 
+// empty variable 
+
+let aa;                 // empty variables 
+console.log(aa);         
+
+// missing properties in objects
+
+let student = {
+    namee: "gayatri", 
+    age: 21
+};
+
+console.log(student);                 // its print all value of object 
+console.log(student.namee);           // name value print 
+console.log(student.city);             // it gives undefined 
+
+// in function without return value 
+
+function great(){
+    a = "hello dear";
+    console.log(a)
+};
+great();                 //  function call 
+hello = great();          // assigning function into the variable 
+console.log(hello);         // printing variable 
+
+// missing function argument 
+
+function word(a){
+    console.log("hello", a);
+}
+word();                 // undefined 
+word("gunjan");            // hello gunjan 
+
+//  these are the case that gives  us undefined datatype in js 
+
+
+// NULL DATATYPE 
+
+var namee = null;              //  intentional absence of any value
+console.log(namee);
+console.log(typeof namee);     // this gives object type but null is not object its a bug and its ocure in 1995. 
+
+//  Question then how can we check it ?? is it null or not 
+//  we use condition with "STRICT EQUALITY OPRATERS"
+
+if (namee === null){
+    console.log("its null")
+}
+
+
+//  BOOLEAN DATATYPE 
+//  in boolean it has only two values "true & false" 
+//  its mainly use in conditions and comparitions 
+
+let is_a = true;
+console.log(is_a); 
+console.log(typeof is_a);
+
+let is_b = false;
+console.log(is_b);
+is_b = !is_b;
+
+let is_right = true;
+console.log(is_right);
+is_right = ! is_right;            // exclamation mark that truns true into false and false into true 
+console.log(is_right);
+
+// logical oprator &&and, ||or
+// this oprators are used with boolean 
+
+if (is_a && is_b){
+    console.log("and_logic_oprator: dono hi true hone par, ye if condition print hoga.")
+};
+
+if(is_a || is_right){
+    console.log("or_logic_oprator: agr dono me se ek bhi true hai to ye print hoga.");
+}
+
+//  type convertion in boolean 
+//  there are two ways to change the dt 
+//  boolean(varname)  and   !!varname    both are responsible for typeconvertion 
+
+num = 1111;
+console.log(num);
+console.log(typeof num);
+//Boolean(num);                  // this worked but not stored thats why its not print or shown 
+ let convert = Boolean(num);
+console.log(typeof num);
+
+console.log(typeof Boolean(num));
+console.log(convert);
+
+// shorcut way !!
+
+let result = 670;
+console.log(typeof result);
+console.log(result);
+
+result = !!result;
+console.log(typeof result);
+console.log(result);
+
+
+//  PRACTICE CODE 
+let userName = "";
+if (userName !== ""){
+    console.log('well come');
+} else {
+    console.log('name enter kre')
+};
+
+
+// Ek variable let loggedInUser = null; banayein aur if-else se check karein:
+let loggedIn = null;
+if (loggedIn !== null){
+    console.log("dashboard open");
+} else{
+    console.log("pls login first");
+};
+
+
+function logincheck(loggedinuser){
+    if (loggedinuser !== null)
+    {
+        console.log("Dashboard opened");
+    }else{
+        console.log("login first")
+    };
+};
+logincheck(null);
+
+// both are same quetions ans but in different ways 
+
+// there is another question  
+// Ek function checkAge(age) banayein:
+//  Agar age >= 18 ho toh true return karein, warna false return karein.
+
+function checkAge(Age){
+    if (Age >= 18){
+        console.log("true");
+    }else{
+        console.log("false");
+    };
+    // return Age;    without return it gives undefined 
+    return Age;           // with return it gives the value
+};
+checkAge(15);
+checkAge(19);
+const result1 = checkAge(19);
+console.log(result1)
