@@ -158,4 +158,42 @@ function checkAge(Age){
 checkAge(15);
 checkAge(19);
 const result1 = checkAge(19);
-console.log(result1)
+console.log(result1);
+
+// SYMBOL DATATYPE 
+// purpose of creating symbol is hgenrating uniqe value 
+
+let emplyee_id1 = Symbol("ARAV");
+let emplyee_id2 = Symbol("ARAV");
+console.log(emplyee_id1 , emplyee_id2);
+console.log(` emplyee 1 ka name: ${emplyee_id1.description}, emplyee 2 ka name: ${emplyee_id2.description}`);
+console.log(typeof emplyee_id1);
+
+if (Symbol("ARAV") === Symbol("ARAV")){
+    console.log('TRUE  both are same.');
+} else {
+    console.log('FALSE  dono same nahi hai.');
+};
+
+
+//  BIGINT DATATYPE 
+//  calculation of big number is not possible with number datatype, so, a new datatype is created for 
+//  big digit numbers 
+//  when we create bigint then we need to use 'n' at the end of the number we assign in the variable
+
+
+//  there are 2 ways of bigint declaration 
+// 1 
+let num1 = 700000000n;
+console.log(num1);
+console.log(typeof num1);
+
+// console.log(5 + 1n);     typeerror because we add two different datatype 
+console.log(10n + 35n);     // in bigint there are same type of data are add sub and so on. 
+
+//  2 
+let num2 = BigInt(34102);
+console.log(num2);
+console.log(typeof num2);
+
+console.log(`adding to bigint numbers is: ${BigInt(30 + 23)}`);
