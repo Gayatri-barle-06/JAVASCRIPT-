@@ -197,3 +197,13 @@ console.log(num2);
 console.log(typeof num2);
 
 console.log(`adding to bigint numbers is: ${BigInt(30 + 23)}`);
+
+//  NUMBER DATATYPE 
+//  number is a datatype that allow all the numbers to store in number datatype 
+// that means for every number like - integer, float/ decimal, negative all of them store in number.
+
+let inte = 20;
+let deci = 4.8;
+let nega = -5;
+console.log(inte, deci, nega);
+console.log(typeof inte, typeof deci, typeof nega);
